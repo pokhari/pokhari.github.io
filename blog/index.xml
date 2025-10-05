@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>pokhari.com</title>
+<link>https://pokhari.cloudrimalaya.com/blog/</link>
+<atom:link href="https://pokhari.cloudrimalaya.com/blog/index.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.8.25</generator>
+<lastBuildDate>Tue, 11 Dec 2018 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>Have a sushi with Ubuntu</title>
+  <dc:creator>Raju Rimal</dc:creator>
+  <link>https://pokhari.cloudrimalaya.com/blog/posts/Have-a-sushi-with-ubuntu/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>If you love quick preview feature in MacOS and you are missing that in your ubuntu, have a sushi and you will be satisfied. Even if you are not a MacOS user, you will get so used to with sushi that you will never get satisfied. You might be thinking what I am babbling about. I am talking about a quick preview of most of the popular file in ubuntu that is provided by gnome-sushi. I have tested with some script files such as <code>py</code>, <code>*r</code>, <code>*md</code>, <code>json</code>. You can also play <code>mp3</code> and other audio, preview images and pdf with just a spacebar. To install sushi, open up your terminal and run,</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">apt</span> install gnome-sushi</span></code></pre></div></div>
+<p>Most probably, you might need to use <code>sudo</code> as well.</p>
+
+
+
+ ]]></description>
+  <guid>https://pokhari.cloudrimalaya.com/blog/posts/Have-a-sushi-with-ubuntu/</guid>
+  <pubDate>Tue, 11 Dec 2018 23:00:00 GMT</pubDate>
+  <media:content url="https://pokhari.cloudrimalaya.com/blog/posts/Have-a-sushi-with-ubuntu/image.png" medium="image" type="image/png" height="91" width="144"/>
+</item>
+<item>
+  <title>Study Ecology in Norway</title>
+  <dc:creator>Raju Rimal</dc:creator>
+  <link>https://pokhari.cloudrimalaya.com/blog/posts/study-ecology-in-norway/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="university-of-oslo" class="level2">
+
+<section id="programs" class="level3">
+
+<ul>
+<li><a href="https://www.uio.no/english/studies/programmes/biodiversity-master/index.html"><strong>Biodiversity and Systematics (master’s two years):</strong></a></li>
+</ul>
+</section>
+</section>
+<section id="norwegian-university-of-life-sciences" class="level2">
+<h2 class="anchored" data-anchor-id="norwegian-university-of-life-sciences">Norwegian University of Life Sciences</h2>
+<section id="programs-1" class="level3">
+<h3 class="anchored" data-anchor-id="programs-1">Programs:</h3>
+<ul>
+<li><a href="https://www.nmbu.no/en/studies/study-options/master/master-of-science-in-ecology"><strong>Master of Science in Ecology</strong></a></li>
+<li><a href="https://www.nmbu.no/en/studies/study-options/master/master_of_science_in_agroecology"><strong>Master of Science in Agroecology</strong></a></li>
+</ul>
+</section>
+<section id="important-information" class="level3">
+<h3 class="anchored" data-anchor-id="important-information">Important Information:</h3>
+<ul>
+<li><a href="https://www.nmbu.no/en/studies/admission/apply"><em>How to apply</em></a></li>
+<li><a href="https://www.nmbu.no/en/studies/admission/apply/financing"><em>Documentation of Financing</em></a></li>
+<li><a href="https://fsweb.no/soknadsweb/login.jsf?inst=nmbu"><em>Application Portal</em></a></li>
+</ul>
+</section>
+</section>
+<section id="norwegian-university-of-science-and-technology" class="level2">
+<h2 class="anchored" data-anchor-id="norwegian-university-of-science-and-technology">Norwegian University of Science and Technology</h2>
+<section id="programs-2" class="level3">
+<h3 class="anchored" data-anchor-id="programs-2">Programs:</h3>
+<ul>
+<li><a href="https://www.ntnu.edu/studies/msindecol"><strong>Industrial Ecology</strong></a></li>
+</ul>
+</section>
+</section>
+<section id="inland-norway-university-of-applied-sciences" class="level2">
+<h2 class="anchored" data-anchor-id="inland-norway-university-of-applied-sciences">Inland Norway University of Applied Sciences</h2>
+<section id="programs-3" class="level3">
+<h3 class="anchored" data-anchor-id="programs-3">Programs:</h3>
+<ul>
+<li><a href="https://eng.inn.no/studies/catalogue/ecology-agriculture-and-biotechnology/master-in-applied-ecology"><strong>Master in Applied Ecology</strong></a></li>
+</ul>
+</section>
+</section>
+<section id="university-of-bergen" class="level2">
+<h2 class="anchored" data-anchor-id="university-of-bergen">University of Bergen</h2>
+<section id="programs-4" class="level3">
+<h3 class="anchored" data-anchor-id="programs-4">Programs:</h3>
+<ul>
+<li><a href="https://www.uib.no/en/studies/MAMN-BIO/DI"><strong>Biodiversity, Evolution and Ecology</strong></a></li>
+</ul>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <guid>https://pokhari.cloudrimalaya.com/blog/posts/study-ecology-in-norway/</guid>
+  <pubDate>Sun, 02 Sep 2018 22:00:00 GMT</pubDate>
+  <media:content url="https://pokhari.cloudrimalaya.com/blog/posts/study-ecology-in-norway/image.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Combine separate odd and even PDF files in Mac</title>
+  <dc:creator>Raju Rimal</dc:creator>
+  <link>https://pokhari.cloudrimalaya.com/blog/posts/combine-separate-odd-even-pdf-in-mac/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Sometimes it is necessary to combine two PDF files one with only even pages and one with only odd pages. Mac Automator can do this task very easily. Just make your PDF files ready and follow the following steps:</p>
+<p><strong>Open Automator</strong><br> Automator is shipped with any Mac. It has many awesome feature that can save your precious time at many occasions. For this task, first open Automator either from application launchpad or from spotlight light search or from application folder. <img src="https://pokhari.cloudrimalaya.com/blog/posts/combine-separate-odd-even-pdf-in-mac/img/AutomatorScreenshot-1.png" class="img-fluid" alt="Automator Start"></p>
+<p><strong>Create new workflow</strong><br> There are various options when you first open automator, choose workflow. It will let you to a blank window with lots of tasks on right hand side of the frame. Find a task to “Combine PDF pages”. You can also use search option on the top of the task list. Drag the task on the blank space on right hand side. To stack multiple PDF just choose “Appending Pages”. In this case we are shuffling two files together, so choose “Shuffling Pages”. <img src="https://pokhari.cloudrimalaya.com/blog/posts/combine-separate-odd-even-pdf-in-mac/img/AutomatorScreenshot-2.png" class="img-fluid" alt="Automator initial screen"></p>
+<p><strong>Drag your PDF files on Automator</strong><br> Now its time to choose the pdf files you are shuffling together. Drag both the files on top of the previously dragged task. So that when you run the complete workflow, the automator will read those files and then perform the PDF shuffling task. <img src="https://pokhari.cloudrimalaya.com/blog/posts/combine-separate-odd-even-pdf-in-mac/img/AutomatorScreenshot-3.png" class="img-fluid" alt="Automator PDF combine"></p>
+<p><strong>Run the Automator and Get the result</strong><br> On the top right corner of Automator, you will find a play button. This will run the whole workflow process, i.e.&nbsp;get the PDF files and combine them together. You will find the output PDF in the “result tab” at the bottom of “Combine PDF pages” task. <img src="https://pokhari.cloudrimalaya.com/blog/posts/combine-separate-odd-even-pdf-in-mac/img/AutomatorScreenshot-4.png" class="img-fluid" alt="Automator PDF Combine"></p>
+<p>Save you output file somewhere and enjoy!</p>
+
+
+
+ ]]></description>
+  <guid>https://pokhari.cloudrimalaya.com/blog/posts/combine-separate-odd-even-pdf-in-mac/</guid>
+  <pubDate>Sun, 20 Dec 2015 23:00:00 GMT</pubDate>
+  <media:content url="https://pokhari.cloudrimalaya.com/blog/posts/combine-separate-odd-even-pdf-in-mac/image.png" medium="image" type="image/png" height="86" width="144"/>
+</item>
+</channel>
+</rss>

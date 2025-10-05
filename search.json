@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "pokhari.com",
+    "section": "",
+    "text": "Pokhari.com"
+  },
+  {
+    "objectID": "blog/posts/study-ecology-in-norway/index.html",
+    "href": "blog/posts/study-ecology-in-norway/index.html",
+    "title": "Study Ecology in Norway",
+    "section": "",
+    "text": "Biodiversity and Systematics (master’s two years):"
+  },
+  {
+    "objectID": "blog/posts/study-ecology-in-norway/index.html#university-of-oslo",
+    "href": "blog/posts/study-ecology-in-norway/index.html#university-of-oslo",
+    "title": "Study Ecology in Norway",
+    "section": "",
+    "text": "Biodiversity and Systematics (master’s two years):"
+  },
+  {
+    "objectID": "blog/posts/study-ecology-in-norway/index.html#norwegian-university-of-life-sciences",
+    "href": "blog/posts/study-ecology-in-norway/index.html#norwegian-university-of-life-sciences",
+    "title": "Study Ecology in Norway",
+    "section": "Norwegian University of Life Sciences",
+    "text": "Norwegian University of Life Sciences\n\nPrograms:\n\nMaster of Science in Ecology\nMaster of Science in Agroecology\n\n\n\nImportant Information:\n\nHow to apply\nDocumentation of Financing\nApplication Portal"
+  },
+  {
+    "objectID": "blog/posts/study-ecology-in-norway/index.html#norwegian-university-of-science-and-technology",
+    "href": "blog/posts/study-ecology-in-norway/index.html#norwegian-university-of-science-and-technology",
+    "title": "Study Ecology in Norway",
+    "section": "Norwegian University of Science and Technology",
+    "text": "Norwegian University of Science and Technology\n\nPrograms:\n\nIndustrial Ecology"
+  },
+  {
+    "objectID": "blog/posts/study-ecology-in-norway/index.html#inland-norway-university-of-applied-sciences",
+    "href": "blog/posts/study-ecology-in-norway/index.html#inland-norway-university-of-applied-sciences",
+    "title": "Study Ecology in Norway",
+    "section": "Inland Norway University of Applied Sciences",
+    "text": "Inland Norway University of Applied Sciences\n\nPrograms:\n\nMaster in Applied Ecology"
+  },
+  {
+    "objectID": "blog/posts/study-ecology-in-norway/index.html#university-of-bergen",
+    "href": "blog/posts/study-ecology-in-norway/index.html#university-of-bergen",
+    "title": "Study Ecology in Norway",
+    "section": "University of Bergen",
+    "text": "University of Bergen\n\nPrograms:\n\nBiodiversity, Evolution and Ecology"
+  },
+  {
+    "objectID": "blog/posts/Have-a-sushi-with-ubuntu/index.html",
+    "href": "blog/posts/Have-a-sushi-with-ubuntu/index.html",
+    "title": "Have a sushi with Ubuntu",
+    "section": "",
+    "text": "If you love quick preview feature in MacOS and you are missing that in your ubuntu, have a sushi and you will be satisfied. Even if you are not a MacOS user, you will get so used to with sushi that you will never get satisfied. You might be thinking what I am babbling about. I am talking about a quick preview of most of the popular file in ubuntu that is provided by gnome-sushi. I have tested with some script files such as py, *r, *md, json. You can also play mp3 and other audio, preview images and pdf with just a spacebar. To install sushi, open up your terminal and run,\napt install gnome-sushi\nMost probably, you might need to use sudo as well."
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog Posts",
+    "section": "",
+    "text": "Have a sushi with Ubuntu\n\n\n\n\n\n\n\n\nDec 12, 2018\n\n\nRaju Rimal\n\n\n\n\n\n\n\n\n\n\n\n\nStudy Ecology in Norway\n\n\n\n\n\n\n\n\nSep 3, 2018\n\n\nRaju Rimal\n\n\n\n\n\n\n\n\n\n\n\n\nCombine separate odd and even PDF files in Mac\n\n\n\n\n\n\n\n\nDec 21, 2015\n\n\nRaju Rimal\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "blog/posts/combine-separate-odd-even-pdf-in-mac/index.html",
+    "href": "blog/posts/combine-separate-odd-even-pdf-in-mac/index.html",
+    "title": "Combine separate odd and even PDF files in Mac",
+    "section": "",
+    "text": "Sometimes it is necessary to combine two PDF files one with only even pages and one with only odd pages. Mac Automator can do this task very easily. Just make your PDF files ready and follow the following steps:\nOpen Automator Automator is shipped with any Mac. It has many awesome feature that can save your precious time at many occasions. For this task, first open Automator either from application launchpad or from spotlight light search or from application folder. \nCreate new workflow There are various options when you first open automator, choose workflow. It will let you to a blank window with lots of tasks on right hand side of the frame. Find a task to “Combine PDF pages”. You can also use search option on the top of the task list. Drag the task on the blank space on right hand side. To stack multiple PDF just choose “Appending Pages”. In this case we are shuffling two files together, so choose “Shuffling Pages”. \nDrag your PDF files on Automator Now its time to choose the pdf files you are shuffling together. Drag both the files on top of the previously dragged task. So that when you run the complete workflow, the automator will read those files and then perform the PDF shuffling task. \nRun the Automator and Get the result On the top right corner of Automator, you will find a play button. This will run the whole workflow process, i.e. get the PDF files and combine them together. You will find the output PDF in the “result tab” at the bottom of “Combine PDF pages” task. \nSave you output file somewhere and enjoy!"
+  }
+]
